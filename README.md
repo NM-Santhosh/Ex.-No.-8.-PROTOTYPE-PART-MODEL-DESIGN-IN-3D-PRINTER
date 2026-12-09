@@ -47,8 +47,10 @@
 
 ## Output:
 <img width="1920" height="1080" alt="Screenshot (70)" src="https://github.com/user-attachments/assets/1d258c46-ec8e-4886-9039-6574b42052d0" />
-### Name:
-### Register Number:
+
+
+### Name:26006601
+### Register Number:N.M.Santhosh
 
 ## RESULT:
 ###   Thus a prototype of the given part model is developed using 3D Printer.
